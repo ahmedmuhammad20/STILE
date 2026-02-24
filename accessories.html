@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>STILE ENERGY LPG | Accessories</title>
+  <meta name="description" content="Shop LPG accessories from STILE ENERGY LPG with add-to-cart and checkout request flow." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">STILE</span>
+        <span class="brand-text">ENERGY LPG</span>
+      </a>
+      <button class="menu-toggle" aria-label="Toggle menu" id="menuToggle">☰</button>
+      <nav class="site-nav" id="siteNav">
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="accessories.html" class="active">Accessories</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact Us</a>
+        <a href="admin.html">Admin</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow">Accessories Shop</p>
+        <h1>LPG Accessories Catalogue</h1>
+        <p>Browse accessories and add items to cart. Checkout request is handled instantly from this serverless page.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container accessories-layout">
+        <div class="grid cards-3 accessories-grid" id="accessoriesGrid"></div>
+
+        <aside class="card cart-panel">
+          <h2>Your Cart (<span id="cartCount">0</span>)</h2>
+          <div id="cartItems" class="cart-items">
+            <p class="muted-text">Your cart is empty.</p>
+          </div>
+          <p class="cart-total">Total: <strong id="cartTotal">₦0</strong></p>
+          <div class="cart-actions">
+            <button id="clearCart" class="btn btn-outline" type="button">Clear Cart</button>
+            <button id="checkoutCart" class="btn btn-primary" type="button">Proceed to Checkout</button>
+          </div>
+
+          <form id="accessoryCheckoutForm" class="checkout-form hidden" novalidate>
+            <h3>Checkout Details</h3>
+            <p class="muted-text">Items: <strong id="checkoutItemCount">0</strong> | Total: <strong id="checkoutTotal">₦0</strong></p>
+
+            <label for="checkoutName">Full Name</label>
+            <input id="checkoutName" name="checkoutName" type="text" required />
+
+            <label for="checkoutPhone">Phone Number</label>
+            <input id="checkoutPhone" name="checkoutPhone" type="tel" required />
+
+            <label for="checkoutEmail">Email (Optional)</label>
+            <input id="checkoutEmail" name="checkoutEmail" type="email" />
+
+            <label>Fulfillment Option</label>
+            <div class="inline-options">
+              <label class="option-pill">
+                <input type="radio" name="checkoutOrderType" value="Pickup" checked />
+                <span>Pickup</span>
+              </label>
+              <label class="option-pill">
+                <input type="radio" name="checkoutOrderType" value="Home Delivery" />
+                <span>Home Delivery</span>
+              </label>
+            </div>
+
+            <div id="checkoutDeliveryFields" class="field-group hidden">
+              <label for="checkoutAddress">Delivery Address</label>
+              <textarea id="checkoutAddress" name="checkoutAddress" rows="3" placeholder="House number, street, area, city"></textarea>
+
+              <label for="checkoutDeliveryTime">Preferred Delivery Time</label>
+              <input id="checkoutDeliveryTime" name="checkoutDeliveryTime" type="text" placeholder="e.g., Tomorrow 10:00 AM" />
+            </div>
+
+            <label>Payment Method</label>
+            <div class="inline-options">
+              <label class="option-pill">
+                <input type="radio" name="checkoutPayment" value="Card" checked />
+                <span>Card</span>
+              </label>
+              <label class="option-pill">
+                <input type="radio" name="checkoutPayment" value="Cash on Delivery" />
+                <span>Cash on Delivery</span>
+              </label>
+            </div>
+
+            <div id="checkoutCardFields" class="field-group">
+              <label for="checkoutCardName">Name on Card</label>
+              <input id="checkoutCardName" name="checkoutCardName" type="text" required />
+
+              <label for="checkoutCardNumber">Card Number</label>
+              <input id="checkoutCardNumber" name="checkoutCardNumber" type="text" inputmode="numeric" placeholder="1234 5678 9012 3456" required />
+
+              <div class="split-fields">
+                <div>
+                  <label for="checkoutCardExpiry">Expiry</label>
+                  <input id="checkoutCardExpiry" name="checkoutCardExpiry" type="text" placeholder="MM/YY" required />
+                </div>
+                <div>
+                  <label for="checkoutCardCvv">CVV</label>
+                  <input id="checkoutCardCvv" name="checkoutCardCvv" type="text" inputmode="numeric" placeholder="123" required />
+                </div>
+              </div>
+            </div>
+
+            <button class="btn btn-primary" type="submit">Submit Checkout</button>
+          </form>
+
+          <p id="cartMessage" class="order-message hidden" aria-live="polite"></p>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-wrap">
+      <p>© <span id="year"></span> STILE ENERGY LPG, Nigeria</p>
+      <p><a href="services.html">Need LPG Service?</a></p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

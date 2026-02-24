@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>STILE ENERGY LPG | Contact Us</title>
+  <meta name="description" content="Reach STILE ENERGY LPG for home LPG delivery and gas infrastructure services in Nigeria." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">STILE</span>
+        <span class="brand-text">ENERGY LPG</span>
+      </a>
+      <button class="menu-toggle" aria-label="Toggle menu" id="menuToggle">☰</button>
+      <nav class="site-nav" id="siteNav">
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="accessories.html">Accessories</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html" class="active">Contact Us</a>
+        <a href="admin.html">Admin</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow">Contact STILE ENERGY LPG</p>
+        <h1>Reach Us for LPG Delivery and Gas Services</h1>
+        <p>Tell us your location, service type, and preferred schedule. Our team will contact you promptly.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container contact-grid">
+        <article class="card">
+          <h2>Get in Touch</h2>
+          <p><strong>Phone:</strong> +234 800 000 0000</p>
+          <p><strong>WhatsApp:</strong> +234 800 000 0000</p>
+          <p><strong>Email:</strong> info@stileenergylpg.com</p>
+          <p><strong>Address:</strong> Lagos, Nigeria</p>
+          <p><strong>Service Hours:</strong> Mon - Sat, 7:00 AM - 8:00 PM</p>
+        </article>
+
+        <article class="card">
+          <h2>Quick Request Form</h2>
+          <form id="contactForm" action="mailto:info@stileenergylpg.com" method="post" enctype="text/plain">
+            <label for="name">Full Name</label>
+            <input id="name" name="name" type="text" required />
+
+            <label for="phone">Phone Number</label>
+            <input id="phone" name="phone" type="tel" required />
+
+            <label for="service">Service Needed</label>
+            <select id="service" name="service" required>
+              <option value="">Select a service</option>
+              <option>LPG Home Delivery</option>
+              <option>Estate Domestic Gas Piping</option>
+              <option>Gas Skid Construction</option>
+              <option>Storage Tank Installation</option>
+              <option>Lubricants Distribution</option>
+              <option>Other</option>
+            </select>
+
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="4" placeholder="Location, cylinder size, preferred date/time" required></textarea>
+
+            <button class="btn btn-primary" type="submit">Send Request</button>
+          </form>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-wrap">
+      <p>© <span id="year"></span> STILE ENERGY LPG, Nigeria</p>
+      <p><a href="index.html">Back to Home</a></p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

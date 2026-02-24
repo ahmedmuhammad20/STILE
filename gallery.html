@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>STILE ENERGY LPG | Gallery</title>
+  <meta name="description" content="Customer reviews, project videos, and site images from STILE ENERGY LPG." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">STILE</span>
+        <span class="brand-text">ENERGY LPG</span>
+      </a>
+      <button class="menu-toggle" aria-label="Toggle menu" id="menuToggle">☰</button>
+      <nav class="site-nav" id="siteNav">
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="accessories.html">Accessories</a>
+        <a href="gallery.html" class="active">Gallery</a>
+        <a href="contact.html">Contact Us</a>
+        <a href="admin.html">Admin</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow">Project Showcase</p>
+        <h1>Customer Reviews, Site Videos & Images</h1>
+        <p>Display completed gas projects, delivery activities, and customer testimony clips.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2>Featured Media</h2>
+        <div class="grid cards-3 media-grid">
+          <article class="media-card">
+            <img src="https://images.unsplash.com/photo-1494412519320-aa613dfb7738?auto=format&fit=crop&w=900&q=80" alt="LPG cylinder delivery" />
+            <div class="media-body">
+              <h3>Home Cylinder Delivery</h3>
+              <p>Fast and safe home delivery service for households.</p>
+            </div>
+          </article>
+          <article class="media-card">
+            <img src="https://images.unsplash.com/photo-1624397747794-3f298dc8f3c1?auto=format&fit=crop&w=900&q=80" alt="Gas pipeline infrastructure" />
+            <div class="media-body">
+              <h3>Estate Gas Piping Project</h3>
+              <p>Domestic gas piping for apartment units and estates.</p>
+            </div>
+          </article>
+          <article class="media-card">
+            <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=900&q=80" alt="Community energy project" />
+            <div class="media-body">
+              <h3>Community Gas Skid Setup</h3>
+              <p>Neighborhood infrastructure and safety-focused installations.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt">
+      <div class="container">
+        <h2>Upload Preview (Serverless)</h2>
+        <p>
+          Select videos or images to preview what can be displayed in your gallery. As a serverless website,
+          this preview stays in your browser and does not save permanently online.
+        </p>
+        <div class="upload-box">
+          <label for="mediaUpload" class="btn btn-primary">Select Images or Videos</label>
+          <input id="mediaUpload" type="file" accept="image/*,video/*" multiple />
+        </div>
+        <div id="previewGrid" class="grid cards-3 preview-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-wrap">
+      <p>© <span id="year"></span> STILE ENERGY LPG, Nigeria</p>
+      <p><a href="contact.html">Contact Us</a></p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

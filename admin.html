@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>STILE ENERGY LPG | Admin Panel</title>
+  <meta name="description" content="Admin panel for STILE ENERGY LPG to manage orders, services, products, stats, and customers." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">STILE</span>
+        <span class="brand-text">ENERGY LPG</span>
+      </a>
+      <button class="menu-toggle" aria-label="Toggle menu" id="menuToggle">☰</button>
+      <nav class="site-nav" id="siteNav">
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="accessories.html">Accessories</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact Us</a>
+        <a href="admin.html" class="active">Admin</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="admin-main">
+    <section class="section admin-dashboard-section">
+      <div class="container admin-dashboard-layout">
+        <aside class="admin-sidebar card">
+          <p class="eyebrow">Dashboard</p>
+          <h2>Admin Navigation</h2>
+          <nav class="admin-side-nav" id="adminSideNav">
+            <button class="admin-nav-btn active" data-view="overview" type="button">Overview</button>
+            <button class="admin-nav-btn" data-view="orders" type="button">Orders</button>
+            <button class="admin-nav-btn" data-view="management" type="button">Products & Services</button>
+            <button class="admin-nav-btn" data-view="customers" type="button">Customers</button>
+            <button class="admin-nav-btn" data-view="settings" type="button">Settings</button>
+          </nav>
+          <a class="btn btn-outline" href="index.html">View Public Site</a>
+        </aside>
+
+        <div class="admin-content-panel">
+          <section id="overview" class="admin-content-block admin-view is-active">
+            <p class="eyebrow">STILE ENERGY LPG Management</p>
+            <h1>Admin Panel</h1>
+            <p>Monitor orders, manage products and services, and track customer and business performance.</p>
+            <div class="admin-stats" id="adminStats">
+              <article class="stat-card"><h3>Total Orders</h3><p id="statOrders">0</p></article>
+              <article class="stat-card"><h3>Total Customers</h3><p id="statCustomers">0</p></article>
+              <article class="stat-card"><h3>Products</h3><p id="statProducts">0</p></article>
+              <article class="stat-card"><h3>Services</h3><p id="statServices">0</p></article>
+              <article class="stat-card"><h3>Estimated Revenue</h3><p id="statRevenue">₦0</p></article>
+              <article class="stat-card"><h3>Pending Orders</h3><p id="statPending">0</p></article>
+            </div>
+          </section>
+
+          <section id="orders" class="admin-content-block admin-view">
+            <h2>Orders</h2>
+            <div class="admin-table-wrap">
+              <table class="admin-table">
+                <thead>
+                  <tr>
+                    <th>Date</th>
+                    <th>Customer</th>
+                    <th>Type</th>
+                    <th>Items</th>
+                    <th>Total</th>
+                    <th>Status</th>
+                    <th>Action</th>
+                  </tr>
+                </thead>
+                <tbody id="ordersTableBody">
+                  <tr><td colspan="7">No orders yet.</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          <section id="management" class="admin-content-block admin-grid-2 admin-view">
+            <article class="card">
+              <h2>Manage Products</h2>
+              <form id="productForm" class="admin-form" novalidate>
+                <label for="productName">Product Name</label>
+                <input id="productName" name="productName" type="text" required />
+
+                <label for="productPrice">Price (₦)</label>
+                <input id="productPrice" name="productPrice" type="number" min="1" required />
+
+                <button class="btn btn-primary" type="submit">Add Product</button>
+              </form>
+              <div id="productsList" class="admin-list"></div>
+            </article>
+
+            <article class="card">
+              <h2>Manage Services</h2>
+              <form id="serviceForm" class="admin-form" novalidate>
+                <label for="serviceName">Service Name</label>
+                <input id="serviceName" name="serviceName" type="text" required />
+
+                <button class="btn btn-primary" type="submit">Add Service</button>
+              </form>
+              <div id="servicesList" class="admin-list"></div>
+            </article>
+          </section>
+
+          <section id="customers" class="admin-content-block admin-view">
+            <h2>Customers</h2>
+            <p class="muted-text">View customer profiles generated from all submitted orders.</p>
+            <article class="card">
+              <h3>Customer Directory</h3>
+              <div id="customersList" class="admin-list"></div>
+            </article>
+          </section>
+
+          <section id="settings" class="admin-content-block admin-view">
+            <h2>Settings</h2>
+            <p class="muted-text">Update business profile information used by your operations team.</p>
+            <article class="card">
+              <h3>Business Settings</h3>
+              <form id="settingsForm" class="admin-form" novalidate>
+                <label for="businessPhone">Business Phone</label>
+                <input id="businessPhone" name="businessPhone" type="text" placeholder="+234 800 000 0000" />
+
+                <label for="businessEmail">Business Email</label>
+                <input id="businessEmail" name="businessEmail" type="email" placeholder="info@stileenergylpg.com" />
+
+                <label for="businessAddress">Business Address</label>
+                <textarea id="businessAddress" name="businessAddress" rows="3" placeholder="Lagos, Nigeria"></textarea>
+
+                <button class="btn btn-primary" type="submit">Save Settings</button>
+              </form>
+              <p id="settingsMessage" class="order-message hidden" aria-live="polite"></p>
+            </article>
+          </section>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-wrap">
+      <p>© <span id="year"></span> STILE ENERGY LPG, Nigeria</p>
+      <p><a href="index.html">Back to Website</a></p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

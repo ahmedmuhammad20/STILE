@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>STILE ENERGY LPG | Services & Online Order</title>
+  <meta name="description" content="Order LPG online from STILE ENERGY LPG with pickup or delivery and payment options including card or cash on delivery." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">STILE</span>
+        <span class="brand-text">ENERGY LPG</span>
+      </a>
+      <button class="menu-toggle" aria-label="Toggle menu" id="menuToggle">☰</button>
+      <nav class="site-nav" id="siteNav">
+        <a href="index.html">Home</a>
+        <a href="services.html" class="active">Services</a>
+        <a href="accessories.html">Accessories</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact Us</a>
+        <a href="admin.html">Admin</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow">Order LPG Online</p>
+        <h1>Services & Online Ordering</h1>
+        <p>
+          Choose LPG or accessories, select pickup or home delivery, and pay with card or cash on delivery.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container order-layout">
+        <article class="card order-card">
+          <h2>Place an Order</h2>
+          <form id="orderForm" novalidate>
+            <label for="orderName">Full Name</label>
+            <input id="orderName" name="orderName" type="text" required />
+
+            <label for="orderPhone">Phone Number</label>
+            <input id="orderPhone" name="orderPhone" type="tel" required />
+
+            <label for="orderEmail">Email (Optional)</label>
+            <input id="orderEmail" name="orderEmail" type="email" />
+
+            <label for="productCategory">What are you ordering?</label>
+            <select id="productCategory" name="productCategory" required>
+              <option value="LPG Refill">LPG Refill</option>
+              <option value="LPG Cylinder Purchase">LPG Cylinder Purchase</option>
+              <option value="Accessories Order">Accessories Order</option>
+              <option value="Installation/Technical Service">Installation / Technical Service</option>
+            </select>
+
+            <label>Fulfillment Option</label>
+            <div class="inline-options">
+              <label class="option-pill">
+                <input type="radio" name="orderType" value="Pickup" checked />
+                <span>Pickup</span>
+              </label>
+              <label class="option-pill">
+                <input type="radio" name="orderType" value="Delivery" />
+                <span>Delivery</span>
+              </label>
+            </div>
+
+            <div id="deliveryFields" class="field-group hidden">
+              <label for="deliveryAddress">Delivery Address</label>
+              <textarea id="deliveryAddress" name="deliveryAddress" rows="3" placeholder="House number, street, area, city"></textarea>
+
+              <label for="deliveryTime">Preferred Delivery Time</label>
+              <input id="deliveryTime" name="deliveryTime" type="text" placeholder="e.g., Today 4:00 PM" />
+            </div>
+
+            <div id="cylinderFields" class="field-group">
+              <label for="cylinderSize">Cylinder Size</label>
+              <select id="cylinderSize" name="cylinderSize" required>
+                <option value="">Select cylinder size</option>
+                <option>3kg</option>
+                <option>6kg</option>
+                <option>12.5kg</option>
+                <option>25kg</option>
+                <option>50kg</option>
+              </select>
+            </div>
+
+            <div id="accessoriesFields" class="field-group hidden">
+              <label>Select Accessories</label>
+              <div class="check-grid">
+                <label class="check-item"><input type="checkbox" name="accessoryItems" value="Gas Stove" />Gas Stove</label>
+                <label class="check-item"><input type="checkbox" name="accessoryItems" value="Iron Grill" />Iron Grill</label>
+                <label class="check-item"><input type="checkbox" name="accessoryItems" value="Burner" />Burner</label>
+                <label class="check-item"><input type="checkbox" name="accessoryItems" value="Burner & Valve" />Burner & Valve</label>
+                <label class="check-item"><input type="checkbox" name="accessoryItems" value="Valves" />Valves</label>
+                <label class="check-item"><input type="checkbox" name="accessoryItems" value="Cast Iron Burner" />Cast Iron Burner</label>
+                <label class="check-item"><input type="checkbox" name="accessoryItems" value="Gas Cylinder" />Gas Cylinder</label>
+                <label class="check-item"><input type="checkbox" name="accessoryItems" value="Coffee Stove" />Coffee Stove</label>
+                <label class="check-item"><input type="checkbox" name="accessoryItems" value="Gas Hose" />Gas Hose</label>
+                <label class="check-item"><input type="checkbox" name="accessoryItems" value="Nut & Joint" />Nut & Joint</label>
+              </div>
+            </div>
+
+            <label for="quantity">Quantity</label>
+            <input id="quantity" name="quantity" type="number" min="1" value="1" required />
+
+            <label>Payment Method</label>
+            <div class="inline-options">
+              <label class="option-pill">
+                <input type="radio" name="paymentMethod" value="Card" checked />
+                <span>Card</span>
+              </label>
+              <label class="option-pill">
+                <input type="radio" name="paymentMethod" value="Cash on Delivery" />
+                <span>Cash on Delivery</span>
+              </label>
+            </div>
+
+            <div id="cardFields" class="field-group">
+              <label for="cardName">Name on Card</label>
+              <input id="cardName" name="cardName" type="text" required />
+
+              <label for="cardNumber">Card Number</label>
+              <input id="cardNumber" name="cardNumber" type="text" inputmode="numeric" placeholder="1234 5678 9012 3456" required />
+
+              <div class="split-fields">
+                <div>
+                  <label for="cardExpiry">Expiry</label>
+                  <input id="cardExpiry" name="cardExpiry" type="text" placeholder="MM/YY" required />
+                </div>
+                <div>
+                  <label for="cardCvv">CVV</label>
+                  <input id="cardCvv" name="cardCvv" type="text" inputmode="numeric" placeholder="123" required />
+                </div>
+              </div>
+            </div>
+
+            <button class="btn btn-primary" type="submit">Place Order</button>
+            <p id="orderMessage" class="order-message hidden" aria-live="polite"></p>
+          </form>
+        </article>
+
+        <aside class="card order-info">
+          <h3>Why Order from STILE ENERGY LPG?</h3>
+          <ul class="clean-list">
+            <li>Fast response for pickup and doorstep delivery</li>
+            <li>Safe, verified cylinders and handling standards</li>
+            <li>Flexible payment options: Card or COD</li>
+            <li>Dedicated support for homes and businesses</li>
+          </ul>
+
+          <h3>Order Process</h3>
+          <ol class="clean-list">
+            <li>Choose product type (LPG, accessories, or service)</li>
+            <li>Select pickup or delivery details</li>
+            <li>Choose items and quantity</li>
+            <li>Pick payment method (Card or COD)</li>
+            <li>Submit order and receive confirmation call</li>
+          </ol>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section alt">
+      <div class="container">
+        <p class="eyebrow">Accessories Catalogue</p>
+        <h2>LPG Accessories We Provide</h2>
+        <p class="section-intro">
+          We supply complete cooking and installation accessories for homes and businesses. Use the order form above to request any item.
+        </p>
+        <p>
+          <a class="btn btn-primary" href="accessories.html">Shop Accessories</a>
+        </p>
+
+        <div class="grid cards-3 catalogue-grid">
+          <article class="catalogue-card"><span class="catalogue-badge">01</span><h3>Gas Stove</h3></article>
+          <article class="catalogue-card"><span class="catalogue-badge">02</span><h3>Iron Grill</h3></article>
+          <article class="catalogue-card"><span class="catalogue-badge">03</span><h3>Burner</h3></article>
+          <article class="catalogue-card"><span class="catalogue-badge">04</span><h3>Burner & Valve</h3></article>
+          <article class="catalogue-card"><span class="catalogue-badge">05</span><h3>Valves</h3></article>
+          <article class="catalogue-card"><span class="catalogue-badge">06</span><h3>Cast Iron Burner</h3></article>
+          <article class="catalogue-card"><span class="catalogue-badge">07</span><h3>Gas Cylinder</h3></article>
+          <article class="catalogue-card"><span class="catalogue-badge">08</span><h3>Coffee Stove</h3></article>
+          <article class="catalogue-card"><span class="catalogue-badge">09</span><h3>Gas Hose</h3></article>
+          <article class="catalogue-card"><span class="catalogue-badge">10</span><h3>Nut & Joint</h3></article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-wrap">
+      <p>© <span id="year"></span> STILE ENERGY LPG, Nigeria</p>
+      <p><a href="contact.html">Need Help? Contact Us</a></p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
